@@ -1,9 +1,6 @@
-h2. General rules
+h2. Pages
 
-* @SHIFT + Enter@ applies change to entire library.
-* @CTRL + Enter@ applies change to search results.
-* Clicking on tag makes it go into edit mode. Pressing @Esc@ or clicking outside exits edit mode.
-* While typing in _search box_ or _add tag box_, best match is hinted in grey.
+# [[Usage]]
 
 h2. Howto
 
@@ -58,6 +55,5 @@ If you have VLC installed, clicking on the file name will start the playback and
 
 h2. Remarks
 
-* The checkboxes at the left don't do anything just yet. They will become functional though in one of the next few releases.
 * Page state is not saved in the current release.
 * Errors are not displayed to the user. You'll have to look into the XHR response to see what went wrong.
