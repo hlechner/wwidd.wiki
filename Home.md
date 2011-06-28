@@ -3,3 +3,4 @@ Pages
 
 - [[Usage]]
 - [[Howto]]
+- [[Changes]]
