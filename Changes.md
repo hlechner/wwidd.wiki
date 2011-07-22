@@ -1,3 +1,21 @@
+0.2.1
+-----
+
+- processing ffmpeg output
+- metadata extraction using ffmpeg
+- libextractor abolished
+- various bugfixes
+
+0.2
+---
+
+- folder name auto-tags preserve spaces
+- improved tag edit interface
+- exploding (splitting) tags
+- patch engine for seamless DB migration
+- thumbnail generation on playback
+- various bugfixes
+
 0.1.4
 -----
 
