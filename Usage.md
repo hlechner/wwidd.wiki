@@ -1,9 +1,9 @@
-Everything in Yalp is designed around fast-paced work. Who would want to spend ages tagging, right?
+In the Wwidd Library, everything is designed around fast-paced work. Who would want to spend ages tagging, right?
 
 Scope
 --------
 
-You want to add, change, and consolidate tags fast, with as little distraction as possible. To that end, Yalp is intentionally lacking the conventional tabs, windows, and dialog boxes that guide you through a particular operation. Instead, to save on typing and mouse clicks, you have one page, where everything is editable in-place, plus the *scope*.
+You want to add, change, and consolidate tags fast, with as little distraction as possible. To that end, the Wwidd Library is intentionally lacking most conventional tabs, windows, and dialog boxes that guide you through a particular operation. Instead, to save on typing and mouse clicks, you have one page, where everything is editable in-place, plus the *scope*.
 
 **The scope defines a group of videos your change will be applied to.**
 
@@ -51,7 +51,7 @@ Controls that are displaying volatile information are all editable in-place. As 
 Assisted actions
 ---------------------
 
-The scope with its shortcuts already saves a great deal on key presses and mouse clicks. To save even more, certain actions in Yalp are assisted with hints.
+The scope with its shortcuts already saves a great deal on key presses and mouse clicks. To save even more, certain actions are assisted with hints.
 
 ### Search
 
