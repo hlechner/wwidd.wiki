@@ -1,4 +1,4 @@
-0.4 (preview)
+0.4
 -----
 
 - tile view now available with thumbnails
@@ -6,6 +6,7 @@
 - appearance adjusted for tablets (iPad, Android)
 - expanding entries in both tile and list views
 - context aware hints displayed at the bottom
+- controls re-arranged to save real estate
 - "preview" popup eliminated
 - heavy refactoring
 
