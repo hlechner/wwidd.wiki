@@ -1,3 +1,26 @@
+0.4 (preview)
+-----
+
+- tile view now available with thumbnails
+- remote mode: starting app on local network IP
+- appearance adjusted for tablets (iPad, Android)
+- expanding entries in both tile and list views
+- context aware hints displayed at the bottom
+- "preview" popup eliminated
+- heavy refactoring
+
+0.3
+-----
+
+- easier branding via separate CSS
+- folder selection control
+- progress indication on import
+- locking sensitive controls during import
+- popup behavior improved
+- better error messages
+- heavy refactoring
+- various bugfixes
+
 0.2.1
 -----
 
