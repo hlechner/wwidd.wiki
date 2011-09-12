@@ -1,3 +1,8 @@
+0.4.1
+-----
+
+- Windows 7 crash fixed
+
 0.4
 -----
 
