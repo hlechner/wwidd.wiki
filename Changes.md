@@ -1,3 +1,8 @@
+0.4.2
+-----
+
+- OS X root paths added
+
 0.4.1
 -----
 
