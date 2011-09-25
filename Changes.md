@@ -1,3 +1,13 @@
+0.4.3
+-----
+
+- Ajax URL (search and page preserved on page reload)
+- performance improvements (CSS & script aggregation, sprites)
+- new library selection control
+- library database file downloadable
+- refactoring
+- various bugfixes
+
 0.4.2
 -----
 
