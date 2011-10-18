@@ -1,3 +1,14 @@
+0.4.4
+-----
+
+- live search
+- re-adding root paths
+- support for .mkv files
+- categories in alphabetical order
+- tag suggestions improved
+- caching re-written (most of jOrder replaced w/ flock)
+- various bugfixes
+
 0.4.3
 -----
 
