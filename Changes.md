@@ -1,3 +1,11 @@
+0.4.5
+-----
+
+- deleting media entries from library
+- adding new libraries
+- improved widgets
+- various bugfixes
+
 0.4.4
 -----
 
