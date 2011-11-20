@@ -1,3 +1,13 @@
+0.4.6
+-----
+
+- batch updates don't reload whole library
+- fixed tag category colors
+- thumbnail extraction as action
+- external libraries upgraded (jQuery 1.7 and Flock 0.1.3)
+- performance improvement of (re-)rendering tags
+- bugfixes
+
 0.4.5
 -----
 
