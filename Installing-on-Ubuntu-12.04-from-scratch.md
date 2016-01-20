@@ -43,11 +43,13 @@ cd wwidd
 git checkout stable
 ```
 
-Verified for Ubuntu 12.10   
-From Wwidd046Ubu.zip (download on main website) copy "flock/" folder to  "~/Projects/wwidd/common"     
-Create folder "~/Projects/wwidd/server/src/node_modules/"   
-Copy "flock-0.1.3.js" into "~/Projects/wwidd/server/src/node_modules/"   
-Copy folders "jorder" and "jquery" from zip file "client/www/ to "~/Projects/wwidd/client/www/   
+Verified for **Ubuntu 12.10**:
+* Create folder: ``~/Projects/wwidd/server/src/node_modules/`` 
+* Download **Wwidd046Ubu.zip** file: [Directly link](http://wwidd.com/files/Wwidd046Ubu.zip) or through the [wwidd website](http://wwidd.com/)
+ * Extract from zip file: ``Wwidd/common/flock/`` folder to ``~/Projects/wwidd/common``     
+ * Extract from zip file: ``Wwidd/common/flock/flock-0.1.3.js`` file into ``~/Projects/wwidd/server/src/node_modules/``   
+ * Extract from zip file: ``Wwidd/client/www/jorder/`` folder to ``~/Projects/wwidd/client/www/``  
+ * Extract from zip file: ``Wwidd/client/www/jquery/`` folder to ``~/Projects/wwidd/client/www/`` 
 
 
 Start Wwidd
