@@ -20,6 +20,23 @@
 + printf
 ```
 
+Command | Installed | Not Installed
+-----|------|-----
+**curl** | `Ubuntu 15.10` `Manjaro 15.12` `Fedora 23` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2` | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Kubuntu 15.10` `Debian 8.3.0` `Mint 17.3`
+**bsdtar** | `Manjaro 15.12` `Sabayon 16.02` `FreeBSD 10.2` | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Fedora 23` `Mint 17.3` `Kali` `CentOS 7-1511`
+**xterm** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Debian 8.3.0` `Sabayon 16.02` `Kali` | `Kubuntu 15.10` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `CentOS 7-1511`
+**sha256sum** | `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` | `Ubuntu 4.10` `FreeBSD 10.2`
+**ifconfig** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2` | `Debian 8.3.0`
+**bash** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali `CentOS 7-1511` `FreeBSD 10.2`
+**wget** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` | `FreeBSD 10.2`
+**nc** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Fedora 23` `Mint 17.3` `Kali` `CentOS 7-1511` `FreeBSD 10.2` | `Manjaro 15.12` `Sabayon 16.02`
+**md5sum** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` | `FreeBSD 10.2`
+**mktemp** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2`
+**unzip** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2`
+**zenity** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2` | `Kubuntu 15.10` 
+**readlink** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2`
+**dirname** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2`
+**printf** | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` `Ubuntu 15.10` `Kubuntu 15.10` `Debian 8.3.0` `Manjaro 15.12` `Fedora 23` `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` `FreeBSD 10.2`
 ---
 
 ```bash
