@@ -22,6 +22,13 @@
 
 ---
 
+```bash
+commands_test=("curl" "bsdtar" "xterm" "sha256sum" "ifconfig" "bash" "wget" "nc" "md5sum" "mktemp" "unzip" "zenity" "readlink" "dirname" "printf")
+
+for index in ${!commands_test[*]};do printf "${commands_test[$index]}"": ";if ( ! hash "${commands_test[$index]}" 2>/dev/null );then printf "\e[1;31mNO\e[0m";else printf "\e[1;34mYES\e[0m";fi;printf "\n";done
+```
+---
+
 ### Ubuntu 4.10:
 ```javascript
 curl: NO
