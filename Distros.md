@@ -1,3 +1,27 @@
+### Default
+```
+* curl
+* bsdtar
+
+* xterm
+* sha256sum (freebsd: sha256)
+* ifconfig
++ bash
+
+* wget
+* nc
+* md5sum (freebsd: md5)
++ mktemp
++ unzip
+
++ zenity
++ readlink
++ dirname
++ printf
+```
+
+---
+
 ### Ubuntu 4.10:
 ```javascript
 curl: NO
