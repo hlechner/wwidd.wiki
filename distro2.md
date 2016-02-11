@@ -35,7 +35,7 @@ Command | - | Installed | Not Installed
 **printf** | :star: | `Ubuntu 4.10` `Ubuntu 7.04` `Ubuntu 10.04` ![image](https://cloud.githubusercontent.com/assets/11244067/12970726/981b6538-d079-11e5-838a-edf582fbc365.png) ![image](https://cloud.githubusercontent.com/assets/11244067/12970697/4076ba94-d079-11e5-9780-70dafd07c25b.png) ![image](https://cloud.githubusercontent.com/assets/11244067/12970605/07555d02-d078-11e5-8053-a6c2bf3264ea.png) `Manjaro 15.12` ![image](https://cloud.githubusercontent.com/assets/11244067/12970665/de427548-d078-11e5-9b6d-1d8a26247807.png) `Mint 17.3` `Sabayon 16.02` `Kali` `CentOS 7-1511` ![image](https://cloud.githubusercontent.com/assets/11244067/12970583/ab611e78-d077-11e5-957f-8858c595fbe3.png)
 
 Details:
-- **FreeBSD** has the commands: *md5*, *sha256* instead of *md5sum*, *sha256sum*
+- **FreeBSD** has the commands: (*md5*, *sha256*) instead of (*md5sum*, *sha256sum*)
 
 ---
 
