@@ -14,7 +14,7 @@
 + mktemp
 + unzip
 
-+ zenity
+* zenity
 + readlink
 + dirname
 + printf
