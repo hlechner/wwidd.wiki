@@ -1,3 +1,20 @@
+
+- Ubuntu 4.10: `warty-release-install-amd64.iso`
+- Ubuntu 7.04: `ubuntu-7.04-desktop-amd64.iso`
+- Ubuntu 10.04: `ubuntu-10.04-desktop-amd64.iso`
+- Ubuntu 15.10: `ubuntu-15.10-desktop-amd64.iso`
+- Kubuntu 15.10: `kubuntu-15.10-desktop-amd64.iso`
+- Debian 8.3.0: `debian-8.3.0-amd64-netinst.iso` -- **details**: installed `gnome3`
+- Manjaro 15.12: `manjaro-gnome-15.12-x86_64.iso`
+- Fedora 23: `Fedora-Live-Workstation-x86_64-23-10.iso` -- **details**: installed `gnome3`
+- Mint 17.3: `linuxmint-17.3-cinnamon-64bit.iso`
+- Sabayon 16.02: `Sabayon_Linux_16.02_amd64_GNOME.iso`
+- Kali: `kali-linux-2016.1-amd64.iso`
+- CentOS 7-1511: `CentOS-7-x86_64-DVD-1511.iso` -- **details**: installed `gnome3`
+- FreeBSD 10.2: `FreeBSD-10.2-RELEASE-amd64-dvd1.iso` -- **details**: installed `gnome3`,`xorg`,`gdm` through `pkg`
+
+---
+
 ### Default
 ```
 * curl
