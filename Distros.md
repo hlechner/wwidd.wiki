@@ -99,6 +99,26 @@ dirname: YES
 printf: YES
 ```
 
+### Kubuntu 15.10:
+```javascript
+curl: NO
+bsdtar: NO
+xterm: NO
+sha256sum: YES
+ifconfig: YES
+bash: YES
+wget: YES
+nc: YES
+md5sum: YES
+mktemp: YES
+unzip: YES
+zenity: NO
+readlink: YES
+dirname: YES
+printf: YES
+```
+
+
 ### Debian 8.3.0
 ```javascript
 curl: NO
