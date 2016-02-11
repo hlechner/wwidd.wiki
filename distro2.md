@@ -12,7 +12,7 @@ Distro Tested:
 - **Sabayon 16.02**: `Sabayon_Linux_16.02_amd64_GNOME.iso`
 - **Kali**: `kali-linux-2016.1-amd64.iso`
 - **CentOS 7-1511**: `CentOS-7-x86_64-DVD-1511.iso` -- **details**: installed `gnome3`
-- ![image](https://cloud.githubusercontent.com/assets/11244067/12970583/ab611e78-d077-11e5-957f-8858c595fbe3.png) **FreeBSD 10.2**: `FreeBSD-10.2-RELEASE-amd64-dvd1.iso` -- **details**: installed `gnome3`,`xorg`,`gdm` through `pkg`
+- ![image](https://cloud.githubusercontent.com/assets/11244067/12970583/ab611e78-d077-11e5-957f-8858c595fbe3.png) **FreeBSD 10.2**: `FreeBSD-10.2-RELEASE-amd64-dvd1.iso` -- **details**: installed (`gnome3`,`xorg`,`gdm`) through `pkg`
 
 ---
 
