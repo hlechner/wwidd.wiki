@@ -2,7 +2,7 @@
 
 ##### 1. First install the dependencies:
 ```
-sudo apt-get install vlc ffmpeg sqlite3 git curl
+sudo apt-get install vlc ffmpeg sqlite3 git-core curl
 ```
 
 ##### 2. install the nvm (Node Version Module):
