@@ -1,3 +1,5 @@
+## Wwidd instalation tutorial on `Arch Linux` and `Antergos`
+
 ### Execute as ROOT:
 
 ##### 1. First install the dependencies:
@@ -5,7 +7,7 @@
 pacman -S vlc ffmpeg sqlite3 xdg-utils gzip nodejs net-tools wget git --needed
 ```
 
-##### 2. create /media directory (workaround for wwidd bug):
+##### 2. create `/media` directory (workaround for wwidd **bug** :bug: ):
 ```
 mkdir /media
 ```
