@@ -7,7 +7,7 @@ sudo apt-get install vlc ffmpeg sqlite3 git-core curl
 
 ##### 2. install the nvm (Node Version Module):
 ```
-wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.30.2/install.sh --no-check-certificate | bash
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.30.2/install.sh | bash
 ```
 - After that: open a new terminal to load the nvm alias!
 
