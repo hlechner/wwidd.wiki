@@ -41,4 +41,4 @@ git clone -b stable http://github.com/wwidd/wwidd.git
 ```
 ./wwidd/start.sh
 ```
-- It will ask to download the missing dependence files which is not included on repository, just confirm it. 
+- It will ask to download the missing dependence files which is not included on git repository, just confirm it. 
