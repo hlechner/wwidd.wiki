@@ -1,13 +1,18 @@
 ## Wwidd instalation tutorial for `Ubuntu 7.04`
 
-Before start, make sure that your Ubuntu 7.04 are using the active repository. You can use the **old-releases.ubuntu.com** repository.
+Before start, make sure that your Ubuntu 7.04 are using the active repository. You can use the **old-releases.ubuntu.com** repository. If you're not using it, consider on use it, you can run the following command to set this repository:
+```
+sudo printf "deb http://old-releases.ubuntu.com/ubuntu/ feisty main restricted\ndeb-src http://old-releases.ubuntu.com/ubuntu/ feisty main restricted\ndeb http://old-releases.ubuntu.com/ubuntu/ feisty-updates main restricted\ndeb-src http://old-releases.ubuntu.com/ubuntu/ feisty-updates main restricted\ndeb http://old-releases.ubuntu.com/ubuntu/ feisty universe\ndeb-src http://old-releases.ubuntu.com/ubuntu/ feisty universe\ndeb http://old-releases.ubuntu.com/ubuntu/ feisty multiverse\ndeb-src http://old-releases.ubuntu.com/ubuntu/ feisty multiverse\ndeb http://old-releases.ubuntu.com/ubuntu/ feisty-security main restricted\ndeb-src http://old-releases.ubuntu.com/ubuntu/ feisty-security main restricted\ndeb http://old-releases.ubuntu.com/ubuntu/ feisty-security universe\ndeb-src http://old-releases.ubuntu.com/ubuntu/ feisty-security universe\ndeb http://old-releases.ubuntu.com/ubuntu/ feisty-security multiverse\ndeb-src http://old-releases.ubuntu.com/ubuntu/ feisty-security multiverse" > /etc/apt/sources.list
+```
+
+--
 
 ##### 1. Install Dependencies:
 ```
-sudo apt-get install vlc ffmpeg sqlite3 git-core curl build-essential libssl-dev libblkid-dev libvolume-id-dev uuid-dev python-json
+sudo apt-get install vlc ffmpeg sqlite3 git-core curl build-essential libssl-dev libblkid-dev libvolume-id-dev uuid-dev python-json xdg-utils
 ```
 
-##### 2. Install Flock (part of util-linux-ng) from source
+##### 2. Install Flock (part of util-linux-ng) from source:
 ```
 mkdir -p ~/util-linux-ng/
 cd ~/util-linux-ng/
@@ -26,7 +31,7 @@ rm -rf ~/util-linux-ng/
 ##### 3. Install NVM (Node Version Module):
 ```
 git clone git://github.com/creationix/nvm.git ~/.nvm && cd ~/.nvm && git checkout `git describe --abbrev=0 --tags`
-source $NVM_DIR/nvm.sh 2>/dev/null
+source ~/.nvm/nvm.sh 2>/dev/null
 echo 'export NVM_DIR="$HOME/.nvm"' >> $HOME/.bashrc
 echo '[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"' >> $HOME/.bashrc
 sed -i '1 i\#!/bin/bash' nvm.sh
@@ -56,7 +61,7 @@ if [[ $(uname -m) == "x86_64" ]]; then sudo apt-get install ia32-libs ia32-libs-
 ```
 cd ~/
 wget -q https://ftp.mozilla.org/pub/firefox/releases/3.0/linux-i686/en-US/firefox-3.0.tar.bz2 --no-check-certificate
-sudo tar -xvf firefox-3.0.tar.bz2 --directory=/opt && mv /opt/firefox /opt/firefox3.0
+sudo tar -xvf firefox-3.0.tar.bz2 --directory=/opt && sudo mv /opt/firefox /opt/firefox3.0
 rm -f ~/firefox-3.0.tar.bz2
 sudo ln -s /opt/firefox3.0/firefox /usr/bin/firefox3.0
 ```
@@ -65,7 +70,7 @@ sudo ln -s /opt/firefox3.0/firefox /usr/bin/firefox3.0
 ##### 6. Install Wwidd:
 ```
 cd ~/
-git clone -b stable git://github.com/wwidd/wwidd.git
+git clone git://github.com/wwidd/wwidd.git
 sudo mv ~/wwidd /opt/
 sudo ln -s /opt/wwidd/start.sh /usr/bin/wwidd
 ```
