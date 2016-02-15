@@ -25,7 +25,7 @@ sudo cp ~/util-linux-ng/util-linux-ng-2.13/sys-utils/flock /usr/bin/
 ```
 - if everything went right, remove the util-linux-ng sources:
 ```
-rm -rf ~/util-linux-ng/
+rm -rf ~/util-linux-ng/ && cd ~/
 ```
 
 ##### 3. Install NVM (Node Version Module):
@@ -46,6 +46,7 @@ source ~/.nvm/nvm.sh 2>/dev/null
 ```
 nvm install -s v0.9.0
 nvm alias default v0.9.0
+source ~/.nvm/nvm.sh 2>/dev/null
 ```
 
 ##### 5. Install Firefox 3.0 (If needed):
