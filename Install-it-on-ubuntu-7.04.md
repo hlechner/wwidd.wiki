@@ -31,7 +31,6 @@ rm -rf ~/util-linux-ng/
 ##### 3. Install NVM (Node Version Module):
 ```
 git clone git://github.com/creationix/nvm.git ~/.nvm && cd ~/.nvm && git checkout `git describe --abbrev=0 --tags`
-source ~/.nvm/nvm.sh 2>/dev/null
 echo 'export NVM_DIR="$HOME/.nvm"' >> $HOME/.bashrc
 echo '[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"' >> $HOME/.bashrc
 sed -i '1 i\#!/bin/bash' nvm.sh
@@ -40,6 +39,7 @@ sed -i 's/sh --server-response/sh --no-check-certificate --server-response/g' nv
 sed -i 's/curl -q \$/curl -q --insecure \$/g' nvm.sh
 sed -i 's/ eval wget \$/ eval wget --no-check-certificate \$/g' nvm.sh
 sed -i 's/nvm_download -L https:\/\/npmjs.org\/install.sh -o - | clean=yes/nvm_download -L https:\/\/npmjs.org\/install.sh -o - | sed '\''s\/curl -\/curl --insecure -\/g'\'' | clean=yes/g' nvm.sh
+source ~/.nvm/nvm.sh 2>/dev/null
 ```
 
 ##### 4. Install Node.JS v0.9.0 on nvm:
