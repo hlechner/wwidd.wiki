@@ -32,9 +32,31 @@ sed -i 's/curl -q -w/curl -q --insecure -w/g' nvm.sh
 sed -i 's/sh --server-response/sh --no-check-certificate --server-response/g' nvm.sh
 sed -i 's/curl -q \$/curl -q --insecure \$/g' nvm.sh
 sed -i 's/ eval wget \$/ eval wget --no-check-certificate \$/g' nvm.sh
+sed -i 's/nvm_download -L https:\/\/npmjs.org\/install.sh -o - | clean=yes/nvm_download -L https:\/\/npmjs.org\/install.sh -o - | sed '\''s\/curl -\/curl --insecure -\/g'\'' | clean=yes/g' nvm.sh
 ```
 
 ##### 4. Install the nodejs v0.9.0 on nvm:
 ```
 nvm install -s v0.9.0
+nvm alias default v0.9.0
 ```
+
+##### 5. Install Firefox 3.0 (If needed):
+The firefox version of default ubuntu 7.04 is too old to run the wwidd properly, so let's Install the firefox 3.0.
+We will use the binary provided by Mozilla, It's 32-bit but work on 32bits or 64bits system.
+
+- If using the 64bits system then run the following command:
+```
+if [[ $(uname -m) == "x86_64" ]]; then sudo apt-get install ia32-libs ia32-libs-gtk; fi
+```
+
+- Let's install firefox 3.0:
+```
+cd ~/
+wget -q https://ftp.mozilla.org/pub/firefox/releases/3.0/linux-i686/en-US/firefox-3.0.tar.bz2 --no-check-certificate
+sudo tar -xvf firefox-3.0.tar.bz2 --directory=/opt && mv /opt/firefox /opt/firefox3.0
+rm -f ~/firefox-3.0.tar.bz2
+sudo ln -s /opt/firefox3.0/firefox /usr/bin/firefox3.0
+```
+- You can start this firefox by command: `firefox3.0`
+
