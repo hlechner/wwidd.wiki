@@ -1,11 +1,13 @@
 ## Wwidd instalation tutorial for `Ubuntu 7.04`
 
-##### 1. First install the dependencies:
+Before start, make sure that your Ubuntu 7.04 are using the active repository. You can use the **old-releases.ubuntu.com** repository.
+
+##### 1. Install Dependencies:
 ```
 sudo apt-get install vlc ffmpeg sqlite3 git-core curl build-essential libssl-dev libblkid-dev libvolume-id-dev uuid-dev python-json
 ```
 
-##### 2. Install flock (part of util-linux-ng) from source
+##### 2. Install Flock (part of util-linux-ng) from source
 ```
 mkdir -p ~/util-linux-ng/
 cd ~/util-linux-ng/
@@ -21,7 +23,7 @@ sudo cp ~/util-linux-ng/util-linux-ng-2.13/sys-utils/flock /usr/bin/
 rm -rf ~/util-linux-ng/
 ```
 
-##### 3. install the nvm (Node Version Module):
+##### 3. Install NVM (Node Version Module):
 ```
 git clone git://github.com/creationix/nvm.git ~/.nvm && cd ~/.nvm && git checkout `git describe --abbrev=0 --tags`
 source $NVM_DIR/nvm.sh 2>/dev/null
@@ -35,7 +37,7 @@ sed -i 's/ eval wget \$/ eval wget --no-check-certificate \$/g' nvm.sh
 sed -i 's/nvm_download -L https:\/\/npmjs.org\/install.sh -o - | clean=yes/nvm_download -L https:\/\/npmjs.org\/install.sh -o - | sed '\''s\/curl -\/curl --insecure -\/g'\'' | clean=yes/g' nvm.sh
 ```
 
-##### 4. Install the nodejs v0.9.0 on nvm:
+##### 4. Install Node.JS v0.9.0 on nvm:
 ```
 nvm install -s v0.9.0
 nvm alias default v0.9.0
@@ -60,3 +62,11 @@ sudo ln -s /opt/firefox3.0/firefox /usr/bin/firefox3.0
 ```
 - You can start this firefox by command: `firefox3.0`
 
+##### 6. Install Wwidd:
+```
+cd ~/
+git clone -b stable git://github.com/wwidd/wwidd.git
+sudo mv ~/wwidd /opt/
+sudo ln -s /opt/wwidd/start.sh /usr/bin/wwidd
+```
+- You can start the Wwidd by command: `wwidd`
