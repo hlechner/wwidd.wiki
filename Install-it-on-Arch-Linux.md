@@ -7,7 +7,7 @@
 pacman -S vlc ffmpeg sqlite3 xdg-utils gzip nodejs net-tools wget git --needed
 ```
 
-##### 2. create `/media` directory (workaround for wwidd **bug** :bug: ):
+##### 2. create `/media` directory (workaround for wwidd **bug** :bug: (https://github.com/wwidd/wwidd/pull/24) ):
 ```
 mkdir /media
 ```
